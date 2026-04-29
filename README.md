@@ -14,7 +14,7 @@ Trait para respuestas JSON normalizadas en APIs Laravel. Unifica el formato de Ã
 composer require mmt/api-response-normalizer
 ```
 
-Si usas [mmt/laravel-feature-scaffold](https://github.com/TitanDvd/laravel-feature-scaffold), este paquete se instala como dependencia y los controladores generados ya usan el trait.
+Si usas [mmt/laravel-feature-scaffold](https://github.com/MMTech-Solutions/laravel-feature-scaffold), este paquete se instala como dependencia y los controladores generados ya usan el trait.
 
 ## Uso
 
